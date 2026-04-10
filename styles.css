@@ -1,0 +1,59 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: #f5f5f5;
+}
+
+/* TABLERO 2x2 */
+#tablero {
+    display: grid;
+    grid-template-columns: repeat(2, 250px);
+    gap: 15px;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+/* CARTAS */
+.carta {
+    width: 250px;
+    height: 250px;
+    background-image: url("logoSena.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+
+    border-radius: 10px;
+}
+
+/* CUANDO SE VOLTEA */
+.carta.volteada {
+    background-image: none;
+}
+
+/* IMAGEN DEL CARRO */
+.carta img {
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+}
+
+/* boton de reinicio */ 
+button {
+    margin-top: 15px;
+    padding: 10px 20px;
+    font-size: 16px;
+    border: none;
+    border-radius: 8px;
+    background-color: #007bff;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
